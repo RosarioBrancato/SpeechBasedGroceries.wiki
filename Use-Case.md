@@ -1,5 +1,7 @@
 This chapter describes the fictive integration problem that we will solve in this project. People should be able to order groceries using nothing else but their speech. To allow this, we integrate three different parties.
 
+![Central Integration Unit (CIU)](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/CIU.png)
+
 
 ## Grocery Store
 
