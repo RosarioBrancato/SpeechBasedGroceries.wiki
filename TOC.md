@@ -11,3 +11,9 @@
 
 
 ![FHNW](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/logo.png)
+
+***
+
+## Table of Contents
+
+tbd...
