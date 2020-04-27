@@ -27,6 +27,15 @@ This chapter outlines the interaction scenarios that can be fully handled thanks
 |06  | Telegram  | “Cool. Your purchase order number is 2105, expected delivery date is 05. May 2020”  |
 
 
+![Flowchart_2](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/flowcharts/Ordering%20Food.png)
 
 
+## 3) Querying Nutrition Facts
+
+|#   | Party     | Message  |
+|:---|:----------|:---------|
+|01  | Customer  | “Hey, what are the nutrition values of Milk Drink (Chocolate)?” |
+|02  | Telegram  | “Milk Drink (Chocolate) has: 15g sugar, 9% fat, ...” |
+
+![Flowchart_3](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/flowcharts/Querying%20Food%20Information.png)
 
