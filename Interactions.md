@@ -1,7 +1,14 @@
 This chapter outlines the interaction scenarios that can be fully handled thanks to the CIU.
 
 
-## 1) Querying Current Fridge Inventory
+1. [Querying Fridge Inventory](#querying_fridge_inventory)  
+2. [Ordering Food](#ordering_food)
+3. [Querying Nutrition Facts](#querying_nutrition_facts)
+ 
+---
+
+
+## 1) Querying Fridge Inventory <a name="querying_fridge_inventory"/>
 
 |#   | Party     | Message  |
 |:---|:----------|:---------|
@@ -15,7 +22,7 @@ This chapter outlines the interaction scenarios that can be fully handled thanks
 
 
 
-## 2) Ordering Food
+## 2) Ordering Food <a name="ordering_food"/>
 
 |#   | Party     | Message  |
 |:---|:----------|:---------|
@@ -30,7 +37,7 @@ This chapter outlines the interaction scenarios that can be fully handled thanks
 ![Flowchart_2](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/flowcharts/Ordering%20Food.png)
 
 
-## 3) Querying Nutrition Facts
+## 3) Querying Nutrition Facts <a name="querying_nutrition_facts"/>
 
 |#   | Party     | Message  |
 |:---|:----------|:---------|
