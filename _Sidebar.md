@@ -1,4 +1,4 @@
-# [Home](https://github.com/RosarioBrancato/SpeechBasedGroceries/wiki)
+### [Home](https://github.com/RosarioBrancato/SpeechBasedGroceries/wiki)
 
 * some
 * text
