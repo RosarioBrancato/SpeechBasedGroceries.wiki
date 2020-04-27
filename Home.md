@@ -16,4 +16,4 @@
 
 ## Table of Contents
 
-See slidebar on your right.
+See sidebar on your right.
