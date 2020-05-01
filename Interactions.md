@@ -1,11 +1,15 @@
 This chapter outlines the interaction scenarios that can be fully handled thanks to the CIU.
 
 
+0. [User Authentication](#user_auth)  
 1. [Querying Fridge Inventory](#querying_fridge_inventory)  
 2. [Ordering Food](#ordering_food)
 3. [Querying Nutrition Facts](#querying_nutrition_facts)
- 
+
 ---
+
+## 0) Querying Fridge Inventory <a name="user_auth"/>
+![Flowchart_0](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/flowcharts/authentication.png)
 
 
 ## 1) Querying Fridge Inventory <a name="querying_fridge_inventory"/>
@@ -45,4 +49,3 @@ This chapter outlines the interaction scenarios that can be fully handled thanks
 |02  | Telegram  | “Milk Drink (Chocolate) has: 15g sugar, 9% fat, ...” |
 
 ![Flowchart_3](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/flowcharts/Querying%20Food%20Information.png)
-
