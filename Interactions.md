@@ -1,15 +1,20 @@
-This chapter outlines the interaction scenarios that can be fully handled thanks to the CIU.
+This chapter outlines the interaction scenarios that can be fully handled thanks to the CIU. To
 
 
 0. [User Authentication](#user_auth)  
+0. [Product Identification](#prod_id)  
 1. [Querying Fridge Inventory](#querying_fridge_inventory)  
 2. [Ordering Food](#ordering_food)
 3. [Querying Nutrition Facts](#querying_nutrition_facts)
 
 ---
 
-## 0) Querying Fridge Inventory <a name="user_auth"/>
-![Flowchart_0](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/flowcharts/authentication.png)
+## 0) User Authentication <a name="user_auth"/>
+![Flowchart_0](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/flowcharts/user_authentication.png)
+
+## 0) Product Identification <a name="prod_id"/>
+![Flowchart_0](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/flowcharts/product_identification.png)
+
 
 
 ## 1) Querying Fridge Inventory <a name="querying_fridge_inventory"/>
@@ -22,7 +27,7 @@ This chapter outlines the interaction scenarios that can be fully handled thanks
 |04  | Telegram  | “Here’s your current inventory: 2x Milk, due on 28. April 2020 ; 1x Cheese, due on 12. May 2020.”  |
 
 
-![Flowchart_1](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/flowcharts/Querying%20Current%20Fridge%20Inventory.png)
+![Flowchart_1](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/flowcharts/querying_fridge_inventory.png)
 
 
 
@@ -38,7 +43,7 @@ This chapter outlines the interaction scenarios that can be fully handled thanks
 |06  | Telegram  | “Cool. Your purchase order number is 2105, expected delivery date is 05. May 2020”  |
 
 
-![Flowchart_2](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/flowcharts/Ordering%20Food.png)
+![Flowchart_2](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/flowcharts/ordering_food.png)
 
 
 ## 3) Querying Nutrition Facts <a name="querying_nutrition_facts"/>
@@ -48,4 +53,4 @@ This chapter outlines the interaction scenarios that can be fully handled thanks
 |01  | Customer  | “Hey, what are the nutrition values of Milk Drink (Chocolate)?” |
 |02  | Telegram  | “Milk Drink (Chocolate) has: 15g sugar, 9% fat, ...” |
 
-![Flowchart_3](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/flowcharts/Querying%20Food%20Information.png)
+![Flowchart_3](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/flowcharts/querying_nutrition_facts.png)
