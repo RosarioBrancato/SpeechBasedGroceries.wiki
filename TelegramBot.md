@@ -2,7 +2,7 @@ User can communication with the CIU by means of a Telegram bot called [@SpeechBa
 
 ![telbot01](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/telbot01.png)
 
-Nutrition values can be queries with "Show me the nutrition values of ...". Technically, this interaction does not require any authentication since it does not access information of an account's virtual fridge. The returned nutrition facts have public character and could also be looked up without having a Fridgy account. As can be seen below, nutrition facts of three different products are returned, since all their product names match with the initial query _Feta_.
+Nutrition values can be queries with "Show me the nutrition values of ...". Technically, this interaction does not require any authentication since it does not access information of some user's virtual fridge. The returned nutrition facts have public character and could also be looked up without having a Fridgy account. As can be seen below, nutrition facts of three different products are returned, since all their product names match with the initial query _Feta_.
 
 ![telbot02](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/telbot02.png)
 
