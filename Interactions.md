@@ -1,5 +1,3 @@
-tbd.. (Roman)
-
 This chapter outlines three interaction scenarios that can be fully handled thanks to the CIU. Since the processes were analysed atomically, two subprocesses are modelled separately in order to benefit from reusability in the main processes. The occurrence of subprocesses in main processes are signalised using a coloured task box. The chapter structures as follows:
 
 - Main-Processes
@@ -53,6 +51,7 @@ This interaction represents the simplest intent-fulfilment-pipeline since it doe
 
 
 ## Sub-Processes
+Sub-processes represent atomic pieces of work which start and end in the CIU lane.
 
 ### i) User Authentication <a name="user_auth"/>
 When an interaction involves user specific information stored on third party systems, the CIU must be authenticated to act as this user on this system.
