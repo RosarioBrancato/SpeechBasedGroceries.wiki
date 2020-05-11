@@ -1,4 +1,4 @@
-This chapter describes the five different systems to be integrated more detailed.
+This chapter describes the five different systems more detailed. The integration happens solely using the Central Integration Unit (CIU).
 
 ![Central Integration Unit (CIU)](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/CIU.png)
 
