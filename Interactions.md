@@ -15,7 +15,7 @@ This chapter outlines three interaction scenarios that can be fully handled than
 
 ## Main-Processes
 
-### 1) Querying Nutrition Facts <a name="querying_nutrition_facts"/>
+### i) Querying Nutrition Facts <a name="querying_nutrition_facts"/>
 In this interaction, users can query Fridgy for nutrition values. As answer, the nutrition values of all products that match the initial query term are returned.
 
 |#   | Party     | Message  |
@@ -26,7 +26,7 @@ In this interaction, users can query Fridgy for nutrition values. As answer, the
 ![Flowchart_3](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/flowcharts/querying_nutrition_facts.png)
 
 
-### 2) Ordering Food <a name="ordering_food"/>
+### ii) Ordering Food <a name="ordering_food"/>
 This interaction turned out to be the most complicated one since it is not a straight-forward intent-fulfilment-pipeline. Most importantly, a product must be uniquely identified and the desired quantity must be captured before the order is registered. Once that happenend, the CIU issues a delivery and places the item into the virtual Fridgy fridge using the user's bearer token stored in the CRM.
 
 |#   | Party     | Message  |
@@ -39,7 +39,7 @@ This interaction turned out to be the most complicated one since it is not a str
 ![Flowchart_2](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/flowcharts/ordering_food.png)
 
 
-### 3) Querying Fridge Inventory <a name="querying_fridge_inventory"/>
+### iii) Querying Fridge Inventory <a name="querying_fridge_inventory"/>
 This interaction represents the simplest intent-fulfilment-pipeline since it does not include any parameters. After Dialogflow fires the fulfilment, the CIU queries the user's virtual fridge content on Fridgy using the bearer token attached to the user's customer record stored in the CRM.
 
 |#   | Party     | Message  |
@@ -54,12 +54,12 @@ This interaction represents the simplest intent-fulfilment-pipeline since it doe
 
 ## Sub-Processes
 
-### 1) User Authentication <a name="user_auth"/>
+### i) User Authentication <a name="user_auth"/>
 When an interaction involves user specific information stored on third party systems, the CIU must be authenticated to act as this user on this system.
 
 ![Flowchart_4](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/flowcharts/user_authentication.png)
 
-### 2) Product Identification <a name="prod_id"/>
+### ii) Product Identification <a name="prod_id"/>
 When an interaction requires a distinct product intensification, the following process applies.
 
 ![Flowchart_5](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/flowcharts/product_identification.png)
