@@ -4,7 +4,7 @@ This chapter describes the five different systems more detailed. The integration
 
 
 ## Grocery Store
-This component is represented by [Fridgy](https://fridgy-frontend.herokuapp.com/), an online service that allows to register products by simply scanning their product code. Consequently, product can be queries in order to receive nutritional information and user can maintain their private virtual fridge. We will use this service for mainly two tasks. One is the retrieval of product information. Secondly, the virtual fridges are used to keep track of all the received goods.
+This component is represented by [Fridgy](https://fridgy-frontend.herokuapp.com/), an online service that allows to register products by simply scanning their product code. Consequently, product can be queried in order to receive nutritional information and user can maintain their private virtual fridge. We will use this service for mainly two tasks. One is the retrieval of product information. Secondly, the virtual fridges are used to keep track of all the received goods.
 
 ## CRM
 This component represents the central storage unit for all customer information. The CIU requests customer names and delivery addresses and forwards it to the logistics system when required. Furthermore, the customers API tokens are also stored in this component. Although only the Fridgy token is of relevance currently, the architecture allows to annex several tokens to a customer from different systems.
