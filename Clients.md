@@ -1,5 +1,7 @@
-tbd... (Toby)
+## CIU Architecture
+As one can see from the below illustration CIU represents the central unit that coordinates the communication between the other systems. It is therefore crucial that there are well defined **interfaces** between CIU and the respective system.
 
+![introduction](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/introduction.png)
 
 ## FridgyClient
 API
