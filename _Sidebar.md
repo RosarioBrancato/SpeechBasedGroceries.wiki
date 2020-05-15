@@ -8,6 +8,6 @@
 
 ### [Interactions](https://github.com/RosarioBrancato/SpeechBasedGroceries/wiki/Interactions)
 
-### [Clients](https://github.com/RosarioBrancato/SpeechBasedGroceries/wiki/Clients)
+### [Software Architecture](https://github.com/RosarioBrancato/SpeechBasedGroceries/wiki/Clients)
 
 ### [Dialogflow](https://github.com/RosarioBrancato/SpeechBasedGroceries/wiki/Dialogflow)
