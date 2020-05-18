@@ -4,9 +4,9 @@
 
 ### [Components](https://github.com/RosarioBrancato/SpeechBasedGroceries/wiki/Components)
 
-### [Telegram Bot](https://github.com/RosarioBrancato/SpeechBasedGroceries/wiki/TelegramBot)
-
 ### [Interactions](https://github.com/RosarioBrancato/SpeechBasedGroceries/wiki/Interactions)
+
+### [Telegram Bot](https://github.com/RosarioBrancato/SpeechBasedGroceries/wiki/TelegramBot)
 
 ### [Software Architecture](https://github.com/RosarioBrancato/SpeechBasedGroceries/wiki/Software-Architecture)
 
