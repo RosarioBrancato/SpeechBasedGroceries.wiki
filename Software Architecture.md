@@ -205,3 +205,6 @@ public Transaction GetRandomTransaction(bool positive = false, int amount = 0){}
 ```
 
 If later a bank system is integrated the `IssuePayment` function should return a boolean value to tell the CIU if the customer has enough funds or not. 
+
+## Dialogflow
+The CIU has a Dialogflow webhook to process requests and return responses. In our project Dialogflow is integrated in the Telegram bot [@SpeechBasedGroceries](https://telegram.me/speechbasedgroceries). The user interacts with Dialogflow though the Telegram bot. The intent of the user is recognised by Dialogflow and once all the required information to fulfil the intent is gathered, Dialogflow sends a request to the CIU. The CIU will process the corresponding business logic to fulfil the user's request and a response is sent back to Dialogflow, which is then also forwarded to Telegram.
