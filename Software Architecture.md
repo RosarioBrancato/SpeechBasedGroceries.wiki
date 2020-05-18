@@ -2,6 +2,9 @@ As one can see from the below illustration CIU represents the central unit that 
 
 ![introduction](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/introduction.png)
 
+## Dialogflow
+The CIU has a Dialogflow webhook to process requests and return responses. In our project Dialogflow is integrated in the Telegram bot [@SpeechBasedGroceries](https://telegram.me/speechbasedgroceries). The user interacts with Dialogflow through the Telegram bot. The intent of the user is recognised by Dialogflow and once all the required information to fulfil the intent is gathered, Dialogflow sends a request to the CIU. The CIU will process the corresponding business logic to fulfil the user's request and a response is sent back to Dialogflow, which is then also forwarded to Telegram.
+
 ### Clients
 Since we decided to program all the integration ourselves within a .NET project in C# we developed our own clients. A client is a class that defines all the **interactions** between the CIU and the external system. Certain resources (e.g. customers) have an individual data model and representation in each system. It is the responsibility of the respective client-interface to provide a mapping between the inside and outside world. This architecture decision allows to separate system specific code in the clients and keep the CIU clean and simple. All the conversion of data model and communication to the systems is delegated to the clients. This also prevents that any external changes can break any logic within the CIU. If changes happen, only the respective client must be updated to ensure the system's integrity.
 
@@ -205,6 +208,3 @@ public Transaction GetRandomTransaction(bool positive = false, int amount = 0){}
 ```
 
 If later a bank system is integrated the `IssuePayment` function should return a boolean value to tell the CIU if the customer has enough funds or not. 
-
-## Dialogflow
-The CIU has a Dialogflow webhook to process requests and return responses. In our project Dialogflow is integrated in the Telegram bot [@SpeechBasedGroceries](https://telegram.me/speechbasedgroceries). The user interacts with Dialogflow though the Telegram bot. The intent of the user is recognised by Dialogflow and once all the required information to fulfil the intent is gathered, Dialogflow sends a request to the CIU. The CIU will process the corresponding business logic to fulfil the user's request and a response is sent back to Dialogflow, which is then also forwarded to Telegram.
