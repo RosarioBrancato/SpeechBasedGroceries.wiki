@@ -9,5 +9,3 @@
 ### [Telegram Bot](https://github.com/RosarioBrancato/SpeechBasedGroceries/wiki/TelegramBot)
 
 ### [Software Architecture](https://github.com/RosarioBrancato/SpeechBasedGroceries/wiki/Software-Architecture)
-
-### [Dialogflow](https://github.com/RosarioBrancato/SpeechBasedGroceries/wiki/Dialogflow)
