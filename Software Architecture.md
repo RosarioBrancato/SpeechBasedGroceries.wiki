@@ -1,6 +1,6 @@
-As one can see from the below illustration CIU represents the central unit that coordinates the communication between the other systems. It is therefore crucial that there are well defined **interfaces** between CIU and the respective system.
+The CIU represents the central unit that coordinates the communication between the other systems. It is therefore crucial that there are well defined **interfaces** between CIU and the respective system. The technical architecture design as suggested by [Rosario](https://github.com/RosarioBrancato) is shown below.
 
-![introduction](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/introduction.png)
+![CIUdiagram](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/CIUdiagram.png)
 
 ## Dialogflow
 The CIU has a Dialogflow webhook to process requests and return responses. In our project Dialogflow is integrated in the Telegram bot [@SpeechBasedGroceries](https://telegram.me/speechbasedgroceries). The user interacts with Dialogflow through the Telegram bot. The intent of the user is recognised by Dialogflow and once all the required information to fulfil the intent is gathered, Dialogflow sends a request to the CIU. The CIU will process the corresponding business logic to fulfil the user's request and a response is sent back to Dialogflow, which is then also forwarded to Telegram.
@@ -91,7 +91,10 @@ During a previous registration call the `CurrentCustomer` object is populated wi
 
 
 ## CrmClient
-The second type of clients handle communication with the Microsoft SQL Servers on Azure.
+The second type of clients handle communication with the Microsoft SQL Servers on Azure. The database structure is rather simple as can be seen in the ERD below.
+
+![CrmClientSQL](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/CrmClientSQL.png)
+
 
 `CrmDAO` provides all the necessary functions to facilitate **CRUD** operations on both **customer** and **token** objects. But it is not called directly by the business logic but only through the `CrmClient`
 ```csharp
@@ -186,6 +189,10 @@ Since the connection string should not be part of the code base we used `appsett
 
 
 ## LogisticsClient
+Similar to the CrmClient, this client also represents a Microsoft SQL Servers on Azure. The ERD below shows its structure.
+
+![LogisticsClientSQL](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/LogisticsClientSQL.png)
+
 The LogisticsClient works in the same fashion as the CrmClient and receives its connection string from the same `AppSettings` instance. It provides the CIU with the following public functions:
 
 ```csharp
@@ -207,4 +214,4 @@ public bool IssuePayment(int customerId, Transaction t){}
 public Transaction GetRandomTransaction(bool positive = false, int amount = 0){}
 ```
 
-If later a bank system is integrated the `IssuePayment` function should return a boolean value to tell the CIU if the customer has enough funds or not. 
+If later a bank system is integrated the `IssuePayment` function should return a boolean value to tell the CIU if the customer has enough funds or not.
