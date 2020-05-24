@@ -1,4 +1,4 @@
-The CIU represents the central unit that coordinates the communication between the other systems. It is therefore crucial that there are well defined **interfaces** between CIU and the respective system. The technical architecture design as suggested by [Rosario](https://github.com/RosarioBrancato) is shown below.
+The CIU represents the central unit that coordinates the communication between the other systems. It is therefore crucial that there are well defined **interfaces** between CIU and the respective system. The CIU's architecture as suggested by [Rosario](https://github.com/RosarioBrancato) is shown below.
 
 ![CIUdiagram](https://github.com/RosarioBrancato/SpeechBasedGroceries/blob/master/Documentation/Figures/CIUdiagram.png)
 
